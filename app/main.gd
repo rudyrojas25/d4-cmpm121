@@ -6,10 +6,10 @@ const GRID := Vector2i(48, 48)  # your call: bigger grids make the dragon feel f
 const TICK_SECONDS := 0.1
 const CAMERA_OFFSET := Vector3(0, 11, 7.5)  # above and behind the head
 const DIRECTIONS := {
-	"ui_up": Vector2i.UP,
-	"ui_down": Vector2i.DOWN,
-	"ui_left": Vector2i.LEFT,
-	"ui_right": Vector2i.RIGHT,
+	"up": Vector2i.UP,
+	"down": Vector2i.DOWN,
+	"left": Vector2i.LEFT,
+	"right": Vector2i.RIGHT,
 }
 
 var session := Session.new(GRID)
